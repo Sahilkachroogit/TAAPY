@@ -1,7 +1,6 @@
 # Algorithmic Resource & Telemetry Analytics
 
-**AICTE | IBM SkillsBuild Data Analytics with AI Internship**  
-**Student:** Sahil Rashid Kachroo
+**Author:** Sahil Rashid Kachroo
 
 ---
 
@@ -137,7 +136,7 @@ Outputs `cloud_compute_dashboard.png`.
 ```
 project/
 ├── telemetry_gen.cpp                              # C++17 benchmark instrumentation
-├── telemetry_raw.csv                                       # Generated telemetry dataset
+├── telemetry_raw.csv                              # Generated telemetry dataset
 ├── ml_pipeline.py                                 # ML training + evaluation
 ├── dashboard.py                                   # Static Matplotlib/Seaborn dashboard
 ├── app.py                                         # Interactive Streamlit dashboard
@@ -150,6 +149,3 @@ project/
 ├── cloud_compute_dashboard.png                    # Static dashboard export
 └── SahilRashidKachroo_AlgorithmicResourceAnalytics.ipynb   # Master notebook
 ```
-
----
-

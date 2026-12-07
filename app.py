@@ -99,7 +99,7 @@ PALETTE = {'binary_exponentiation':'#00C8FF',
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.image('https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg', width=80)
+    st.image('images.jpg', width=80)
     st.title('⚙️ Control Panel')
     st.markdown('---')
 
@@ -128,7 +128,7 @@ cloud_cost    = pred_time_s * core_count * (hourly_cost / 3600)
 
 # ── Header ────────────────────────────────────────────────────────────────────
 st.title('🖥️ Cloud Compute Telemetry Analytics')
-st.markdown('**AICTE | IBM SkillsBuild Data Analytics with AI Internship** — Sahil Rashid Kachroo')
+st.markdown('**NCUOK | Python Project** — Sahil Kachroo,Tanveer Razaaq, Nasir Kar,Muarif Bashir')
 st.markdown('---')
 
 # ── Metric cards ──────────────────────────────────────────────────────────────
