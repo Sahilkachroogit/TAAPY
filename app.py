@@ -99,7 +99,7 @@ PALETTE = {'binary_exponentiation':'#00C8FF',
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.image('images.jpg', width=80)
+    st.image('images.png', width=80)
     st.title('⚙️ Control Panel')
     st.markdown('---')
 
@@ -110,8 +110,8 @@ with st.sidebar:
     core_count   = st.slider('VM Core Count', 1, 128, 8)
     hourly_cost  = st.number_input('Hourly Server Cost ($)', 0.10, 50.0, 2.50, step=0.10)
     st.markdown('---')
-    st.caption('AICTE | IBM SkillsBuild\nData Analytics with AI Internship')
-    st.caption('Student: Sahil Rashid Kachroo')
+    st.caption('NCUOK | Python Project')
+    st.caption('Student: Sahil Rashid Kachroo,Tanveer Razaaq, Nasir Kar,Muarif Bashir')
 
 # ── Predictions ───────────────────────────────────────────────────────────────
 algo_enc  = le.transform([selected_algo])[0]
