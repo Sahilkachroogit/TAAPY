@@ -1,6 +1,5 @@
 """
 app.py — Algorithmic Resource & Telemetry Analytics
-AICTE | IBM SkillsBuild Data Analytics with AI Internship
 Student: Sahil Rashid Kachroo
 """
 
